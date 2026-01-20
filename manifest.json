@@ -1,0 +1,15 @@
+{
+  "name": "Chat UI Pro",
+  "short_name": "ChatUI",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#007aff",
+  "icons": [
+    {
+      "src": "https://api.dicebear.com/7.x/fun-emoji/svg?seed=AppIcon",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}
